@@ -1,0 +1,29 @@
+# Shai's Life HQ — Netlify settings
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Security: the page may only talk to this site (and load Google Fonts),
+# so dashboard data can't be sent anywhere else.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+
+# Plan With Shai: your invitation links (yoursite/p/<code>) open the public guest page.
+[[redirects]]
+  from = "/p/*"
+  to = "/plan.html"
+  status = 200
+
+# Shared plan pages: yoursite/s/<code> opens the group planning page.
+[[redirects]]
+  from = "/s/*"
+  to = "/share.html"
+  status = 200

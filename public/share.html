@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Let’s plan ♡</title>
+<meta name="theme-color" content="#fbf5e9">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Let’s plan ♡">
+<meta property="og:description" content="RSVP, vote on times, and see the plan together.">
+<meta property="og:image" content="https://shai-life.netlify.app/og-plan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbf5e9;--grid:#f0e7d4;--card:#fffdf7;--line:#ebdfca;--ink:#2b3a48;--ink2:#5b6570;--muted:#958f86;--rose:#b45f6d;--rose2:#d98d9a;--pink:#f8dfe4;--sage:#9fb085;--sage-bg:#e7edda;--butter-bg:#faf0cf;--lav-bg:#ede7f8;--blue-bg:#e2e9f2;
+  --serif:'Instrument Serif',Georgia,serif;--hand:'Caveat',cursive;--sans:Inter,system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px;min-height:100vh;padding:24px 16px 60px;line-height:1.45}
+.wrap{max-width:620px;margin:0 auto;display:grid;gap:16px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 18px;box-shadow:0 8px 24px #b4906014}
+.tape{position:absolute;top:-11px;left:50%;width:100px;height:24px;transform:translateX(-50%) rotate(-3deg);background:#f4c6d0cc;border-radius:3px}
+.kick{font-family:var(--hand);font-size:22px;color:var(--rose);text-align:center}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,8vw,42px);line-height:1.05;text-align:center;margin:2px 0 8px}
+h2{font-family:var(--serif);font-weight:400;font-size:25px;margin-bottom:10px}h2 em,h1 em{color:var(--rose)}
+.facts{display:grid;gap:4px;text-align:center;color:var(--ink2);font-size:15px}
+.about{margin-top:10px;text-align:center;color:var(--ink2);font-style:italic}
+.badge{display:inline-block;border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600;background:var(--lav-bg);color:#5d4a86}
+.badge.ok{background:#e3f3e6;color:#2f6b3a}.badge.warn{background:#fff1d6;color:#8a5a00}.badge.off{background:#eee;color:#666}
+.center{text-align:center}.muted{color:var(--muted)}.small{font-size:13px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{font:inherit;font-weight:600;font-size:15px;border:0;border-radius:999px;padding:11px 18px;background:var(--ink);color:#fff;cursor:pointer}
+.btn.soft{background:var(--pink);color:#7d3946}.btn.ghost{background:none;color:var(--rose);padding:6px 4px;text-decoration:underline;font-weight:500}
+.btn:disabled{opacity:.55;cursor:default}.btn.full{width:100%}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{font:inherit;font-size:14px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--pink);border-color:var(--rose2);color:#7d3946;font-weight:600}
+.seg.v button[aria-pressed=true][data-v=yes]{background:var(--sage-bg);border-color:var(--sage);color:#3e5129}
+.seg.v button[aria-pressed=true][data-v=no]{background:#eee;border-color:#bbb;color:#555}
+.seg.v button{padding:6px 11px;font-size:13px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:9px 11px;outline:none;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:var(--rose2);box-shadow:0 0 0 3px var(--pink)}
+textarea{width:100%;min-height:70px;resize:vertical}
+button:focus-visible{outline:3px solid var(--rose2);outline-offset:2px}
+.people{display:flex;flex-wrap:wrap;gap:6px}.people span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px}
+.opt{border-top:1px dashed var(--line);padding:10px 0;display:grid;gap:6px}
+.opt b{font-weight:600}.opt small{color:var(--muted)}
+.bar{height:6px;border-radius:99px;background:#f1ece2;overflow:hidden}.bar i{display:block;height:100%;background:var(--sage)}
+.li{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-top:1px dashed var(--line)}
+.li:first-child{border-top:0}.li small{color:var(--muted);display:block}
+.li.done span{text-decoration:line-through;color:var(--muted)}
+.msg{padding:9px 12px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.msg.owner{background:#fff5f8;border-color:#f1c4ce}.msg.mine{background:var(--blue-bg)}
+.msg b{font-size:13px}.msg small{color:var(--muted);font-size:11.5px;margin-left:6px}
+.thread{display:grid;gap:8px;margin-bottom:10px;max-height:420px;overflow:auto}
+.rng{display:grid;grid-template-columns:1fr auto auto auto auto;gap:6px;align-items:center;margin-bottom:6px}
+.rng span{color:var(--muted);font-size:13px}
+.err{background:#fde8ea;color:#8a2f3c;border-radius:12px;padding:10px 12px;font-size:14px;margin-bottom:8px}
+.note{background:var(--butter-bg);border-radius:12px;padding:10px 12px;font-size:14px;color:#6b5420}
+.hp{position:absolute;left:-9999px}
+.foot{text-align:center;color:var(--muted);font-size:12px}
+.plink{color:var(--rose);text-decoration:none;border-bottom:1px dotted currentColor}
+.acl{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:#fffdf7;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px #0002;max-height:280px;overflow:auto;padding:4px;text-align:left}
+.acl div{padding:8px 10px;border-radius:10px;cursor:pointer}.acl div.on,.acl div:hover{background:#fdf0f4}.acl b{display:block;font-size:14px}.acl small{color:var(--muted);font-size:12px}.acl p{font-size:11px;color:var(--muted);padding:6px 10px 4px}
+@media (max-width:460px){.rng{grid-template-columns:1fr 1fr auto}.rng input[type=date]{grid-column:1/-1}.rng span{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap" id="app" aria-live="polite"><div class="card"><span class="tape"></span><p class="kick">one moment…</p></div></main>
+<script>
+(function(){
+  'use strict';
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+  var qs = new URLSearchParams(location.search);
+  var token = (location.pathname.match(/\/s\/([A-Za-z0-9_-]{16,})/) || [])[1] || qs.get('t') || '';
+  var API = '/api/share/' + encodeURIComponent(token), LS = 'share-' + token;
+  var ls = { get:function(){ try { return localStorage.getItem(LS) || ''; } catch(e){ return ''; } }, set:function(v){ try { localStorage.setItem(LS, v); } catch(e){} } };
+  var key = qs.get('p') || ls.get(); if (qs.get('p')) ls.set(qs.get('p'));
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var dt = function(y){ var a = y.split('-'); return new Date(Date.UTC(+a[0], +a[1] - 1, +a[2])); };
+  var day = function(y){ var d = dt(y); return DAYS[d.getUTCDay()].slice(0, 3) + ', ' + MON[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
+  var t12 = function(t){ if (!t) return ''; var a = t.split(':'), h = +a[0], m = +a[1]; return (h % 12 || 12) + (m ? ':' + (m < 10 ? '0' : '') + m : '') + (h >= 12 ? 'pm' : 'am'); };
+  var when = function(d, s, e){ return d ? day(d) + (s ? ' · ' + t12(s) + (e ? '–' + t12(e) : '') : '') : ''; };
+  var tzName = function(tz){ try { return new Intl.DateTimeFormat('en-US', {timeZone:tz, timeZoneName:'long'}).formatToParts(new Date()).filter(function(p){ return p.type === 'timeZoneName'; })[0].value; } catch(e){ return tz; } };
+  var app = $('app'), V = null, ranges = null, error = '';
+  var RS = {yes:'Going', maybe:'Maybe', no:'Can’t make it'}, RSI = {yes:'✓', maybe:'?', no:'✕', '':'·'};
+  var STATUS = {Confirmed:'ok', 'Reschedule Requested':'warn', Cancelled:'off', Completed:'off'};
+
+  if (!token){ app.innerHTML = '<div class="card"><h1>This link is <em>incomplete</em></h1><p class="center muted">Ask the organizer to send it again.</p></div>'; return; }
+  load();
+  function call(path, body){ return fetch(API + path, body ? {method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body)} : undefined).then(function(r){ return r.json().then(function(j){ return {ok:r.ok, status:r.status, j:j}; }); }); }
+  function load(){
+    call(key ? '?p=' + encodeURIComponent(key) : '').then(function(x){
+      if (!x.ok){ app.innerHTML = '<div class="card"><span class="tape"></span><p class="kick">oh no</p><h1>This plan is <em>closed</em></h1><p class="center muted">' + esc(x.j.error || 'This link isn’t working.') + '</p></div>'; return; }
+      if (x.j.needJoin) return join(x.j);
+      V = x.j; ranges = null; draw();
+    }).catch(function(){ app.innerHTML = '<div class="card"><h1>Couldn’t <em>load</em></h1><p class="center muted">Check your connection and refresh.</p></div>'; });
+  }
+  function join(j){
+    var p = j.plan || {};
+    app.innerHTML = '<div class="card"><span class="tape"></span><p class="kick">let’s plan</p><h1>' + esc(p.title || 'A plan') + '</h1><p class="center muted">with ' + esc(j.ownerName) + (p.date ? ' · ' + when(p.date, p.start) : '') + '</p>' +
+      (j.badKey ? '<p class="note" style="margin-top:12px">This personal link isn’t valid anymore. ' + (j.allowJoin ? 'You can join again below.' : 'Ask ' + esc(j.ownerName) + ' for a new one.') + '</p>' : '') +
+      (j.allowJoin ? '<form id="jf" style="margin-top:16px;display:grid;gap:10px"><label class="center"><b style="font-family:var(--serif);font-weight:400;font-size:22px">What’s your name?</b></label><input id="jn" maxlength="40" autocomplete="given-name" aria-label="Your name"><input class="hp" id="jw" tabindex="-1" aria-hidden="true"><div id="je"></div><button class="btn full">Join the plan ♡</button><p class="center muted small">Only people with this link can see the plan. ' + esc(j.ownerName) + ' can remove anyone.</p></form>'
+        : '<p class="note" style="margin-top:12px">This plan is invite-only. Ask ' + esc(j.ownerName) + ' for your personal link.</p>') + '</div>';
+    if ($('jf')) $('jf').onsubmit = function(e){ e.preventDefault(); var n = $('jn').value.trim(); if (!n){ $('je').innerHTML = '<p class="err">Please add your name.</p>'; return; }
+      call('/join', {name:n, website:$('jw').value}).then(function(x){ if (!x.ok){ $('je').innerHTML = '<p class="err">' + esc(x.j.error) + '</p>'; return; } key = x.j.key; ls.set(key); history.replaceState(null, '', location.pathname + '?' + (qs.get('t') ? 't=' + encodeURIComponent(token) + '&' : '') + 'p=' + encodeURIComponent(key)); load(); }); };
+  }
+  function act(op, args, btn){
+    if (btn) btn.disabled = true;
+    var body = Object.assign({p:key, op:op}, args || {});
+    return call('/act', body).then(function(x){ if (btn) btn.disabled = false; if (!x.ok){ error = x.j.error || 'Couldn’t save that.'; draw(); return false; } error = ''; V = x.j; if (op === 'free') ranges = null; draw(); return true; })
+      .catch(function(){ if (btn) btn.disabled = false; error = 'Couldn’t reach the page. Check your connection.'; draw(); });
+  }
+  function draw(){
+    var p = V.plan, me = V.me, locked = V.closedForGuests, st = p.status || 'Planning', confirmed = st === 'Confirmed' && p.date;
+    var keepScroll = window.scrollY, html = '';
+    html += '<div class="card"><span class="tape"></span><p class="kick">let’s plan</p><h1>' + esc(p.title || 'Our plan') + '</h1><p class="center"><span class="badge ' + (STATUS[st] || '') + '">' + esc(st) + '</span></p>' +
+      '<div class="facts" style="margin-top:10px"><span>' + (p.date ? '📅 ' + when(p.date, p.start, p.end) : '📅 Date to be decided') + '</span>' + (p.place ? '<span><a class="plink" href="' + esc(/^https:\/\//i.test(p.placeLink || '') ? p.placeLink : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.place)) + '" target="_blank" rel="noopener">📍 ' + esc(p.place) + '</a></span>' : '') + (p.budget ? '<span>💸 Budget ' + esc(p.budget) + '</span>' : '') + (p.transport ? '<span>🚗 ' + esc(p.transport) + '</span>' : '') + '<span class="muted small">Organized by ' + esc(V.ownerName) + '</span></div>' +
+      (p.about ? '<p class="about">' + esc(p.about) + '</p>' : '') + (V.rsvpBy ? '<p class="center small muted" style="margin-top:8px">' + (locked ? 'Replies closed on ' : 'Please reply by ') + day(V.rsvpBy) + '</p>' : '') + '</div>';
+    html += memCard(p) + calCard(p);
+    if (error) html += '<p class="err" role="alert">' + esc(error) + '</p>';
+    html += '<div class="card"><h2>Hi, <em>' + esc(me.name) + '</em> ♡</h2><p class="muted small" style="margin-bottom:8px">Are you in?</p><div class="seg" role="group" aria-label="Your reply">' + ['yes','maybe','no'].map(function(v){ return '<button data-rsvp="' + v + '" aria-pressed="' + (me.rsvp === v) + '"' + (locked ? ' disabled' : '') + '>' + RS[v] + '</button>'; }).join('') + '</div>' +
+      '<p class="muted small" style="margin:14px 0 6px">Who’s in</p><div class="people">' + V.people.map(function(x){ return '<span title="' + esc(RS[x.rsvp] || 'No reply yet') + '">' + RSI[x.rsvp || ''] + ' ' + esc(x.name) + (x.id === me.id ? ' (you)' : '') + '</span>'; }).join('') + '</div></div>';
+    if (!confirmed) html += freeCard(locked);
+    V.polls.forEach(function(q){ html += pollCard(q, locked); });
+    html += '<div class="card"><h2>Shared <em>checklist</em></h2>' + (V.checklist.length ? V.checklist.map(function(c){ return '<label class="li ' + (c.done ? 'done' : '') + '"><input type="checkbox" data-chk="' + c.id + '" ' + (c.done ? 'checked' : '') + '><span>' + esc(c.text) + (c.assignee ? '<small>' + esc(c.assignee) + '</small>' : '') + '</span></label>'; }).join('') : '<p class="muted small">Reservations, tickets, rides, what to bring…</p>') +
+      '<form id="cf" class="row" style="margin-top:10px"><input id="ct" maxlength="120" placeholder="Add an item" aria-label="New checklist item" style="flex:1"><input id="ca" maxlength="40" placeholder="Who (optional)" aria-label="Who will do it" style="width:120px"><button class="btn soft">Add</button></form></div>';
+    html += '<div class="card"><h2>Suggest <em>something</em></h2>' + (V.suggestions.length ? V.suggestions.map(function(g){ return '<div class="li"><span><b>' + esc(g.by) + '</b> suggested ' + ({date:'a date', activity:'an activity', place:'a place', change:'a change'}[g.kind]) + ': ' + esc([g.date && when(g.date, g.start), g.text].filter(Boolean).join(' · ')) + '</span></div>'; }).join('') : '') +
+      (locked ? '<p class="muted small">Replies are closed.</p>' : '<form id="sf" style="display:grid;gap:8px;margin-top:8px"><select id="sk" aria-label="Kind of suggestion"><option value="date">A date</option><option value="activity">An activity</option><option value="place">A place</option><option value="change">A change to the plan</option></select><div class="row"><input type="date" id="sd" aria-label="Date"><input type="time" id="ss" aria-label="Time"></div><input id="st" maxlength="400" placeholder="Your idea (a place, an activity, what to change)"><button class="btn soft">Send suggestion</button><p class="muted small">' + esc(V.ownerName) + ' decides on changes.</p></form>') + '</div>';
+    html += '<div class="card"><h2>Chat <em>about it</em></h2><div class="thread" id="th">' + (V.comments.length ? V.comments.map(function(c){ return '<div class="msg ' + (c.owner ? 'owner' : c.mine ? 'mine' : '') + '"><b>' + esc(c.by) + '</b><small>' + new Date(c.at).toLocaleString('en-US', {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'}) + '</small><div>' + esc(c.text) + '</div></div>'; }).join('') : '<p class="muted small">No messages yet. Say hi!</p>') + '</div>' +
+      '<form id="mf" style="display:grid;gap:8px"><textarea id="mt" maxlength="800" placeholder="Write a message" aria-label="Message"></textarea><button class="btn">Send</button></form></div>';
+    html += '<p class="foot">Only people in this plan can see it. Nothing here changes ' + esc(V.ownerName) + '’s calendar until ' + esc(V.ownerName) + ' confirms.</p>';
+    app.innerHTML = html; window.scrollTo(0, keepScroll);
+    var th = $('th'); if (th) th.scrollTop = th.scrollHeight;
+    app.querySelectorAll('[data-rsvp]').forEach(function(b){ b.onclick = function(){ act('rsvp', {rsvp:b.dataset.rsvp}, b); }; });
+    app.querySelectorAll('[data-vote]').forEach(function(b){ b.onclick = function(){ var cur = b.getAttribute('aria-pressed') === 'true'; act('vote', {poll:b.dataset.poll, option:b.dataset.opt, vote:cur ? '' : b.dataset.v}, b); }; });
+    app.querySelectorAll('form[data-addopt]').forEach(function(f){ f.onsubmit = function(e){ e.preventDefault(); var q = V.polls.filter(function(x){ return x.id === f.dataset.addopt; })[0]; act('addOption', {poll:q.id, label:f.l ? f.l.value : '', date:f.d ? f.d.value : '', start:f.s ? f.s.value : ''}, f.querySelector('button')); }; });
+    app.querySelectorAll('[data-chk]').forEach(function(c){ c.onchange = function(){ act('check', {id:c.dataset.chk, done:c.checked}); }; });
+    $('cf').onsubmit = function(e){ e.preventDefault(); if (!$('ct').value.trim()) return; act('check', {text:$('ct').value, assignee:$('ca').value}, this.querySelector('button')); };
+    if ($('sf')) $('sf').onsubmit = function(e){ e.preventDefault(); act('suggest', {kind:$('sk').value, text:$('st').value, date:$('sd').value, start:$('ss').value}, this.querySelector('button')); };
+    $('mf').onsubmit = function(e){ e.preventDefault(); if (!$('mt').value.trim()) return; act('comment', {text:$('mt').value}, this.querySelector('button')); };
+    if ($('ics')) $('ics').onclick = function(){ icsFile(V.plan); };
+    bindFree();
+    V.polls.forEach(function(q){ if (q.kind === 'place'){ var f = app.querySelector('form[data-addopt="' + q.id + '"]'); if (f && f.l) placeAC(f.l); } });
+    if ($('sk')){ var sk = $('sk'), hook = function(){ if (sk.value === 'place') placeAC($('st')); }; sk.addEventListener('change', hook); hook(); }
+  }
+  // Calendar links: the plan's time in the organizer's timezone, converted to UTC so any calendar shows it right.
+  function utcStamp(ymd, hm, tz){
+    var a = ymd.split('-').map(Number), b = (hm || '00:00').split(':').map(Number), guess = Date.UTC(a[0], a[1] - 1, a[2], b[0], b[1]);
+    try { var p = {}; new Intl.DateTimeFormat('en-US', {timeZone:tz, year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).formatToParts(new Date(guess)).forEach(function(x){ p[x.type] = x.value; });
+      var seen = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute); guess -= (seen - guess); } catch(e){}
+    return new Date(guess).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  }
+  function calCard(p){
+    if (!p.date || !p.start || p.status === 'Cancelled') return '';
+    var s = utcStamp(p.date, p.start, V.tz), e = utcStamp(p.date, p.end || p.start, V.tz); if (e <= s) e = new Date(new Date(s.replace(/(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z/, '$1-$2-$3T$4:$5:$6Z')).getTime() + 2 * 36e5).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    var g = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(p.title || 'Plan') + '&dates=' + s + '/' + e + '&details=' + encodeURIComponent('Planned with ' + V.ownerName + ': ' + location.href.split('?')[0]) + (p.place ? '&location=' + encodeURIComponent(p.place) : '');
+    return '<div class="card center"><h2>Add it to <em>your calendar</em></h2><div class="row" style="justify-content:center"><button class="btn soft" type="button" id="ics">Apple / Outlook (.ics)</button><a class="btn soft" style="text-decoration:none" href="' + esc(g) + '" target="_blank" rel="noopener">Google Calendar</a></div><p class="muted small" style="margin-top:8px">Nothing is added to anyone’s calendar unless you tap one of these.</p></div>';
+  }
+  function icsFile(p){
+    var s = utcStamp(p.date, p.start, V.tz), e = utcStamp(p.date, p.end || p.start, V.tz), x = function(t){ return String(t || '').replace(/[\;,]/g, function(m){ return '\\' + m; }).replace(/\n/g, '\\n'); };
+    if (e <= s) e = s;
+    var body = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Plan With Shai//EN','BEGIN:VEVENT','UID:' + token + '@plan','DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''),'DTSTART:' + s,'DTEND:' + e,'SUMMARY:' + x(p.title),(p.place ? 'LOCATION:' + x(p.place) : ''),'DESCRIPTION:' + x('Planned with ' + V.ownerName),'END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n');
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([body], {type:'text/calendar'})); a.download = (p.title || 'plan').replace(/[^\w]+/g, '-').toLowerCase() + '.ics'; document.body.appendChild(a); a.click(); a.remove();
+  }
+  function memCard(p){
+    var m = p.memory; if (!m || (!m.moment && !(m.photos || []).length)) return '';
+    return '<div class="card"><h2>A little <em>memory</em> ♡</h2>' + (m.photos || []).map(function(u){ return '<img src="' + esc(u) + '" alt="Photo from this plan" style="width:100%;border-radius:14px;margin-bottom:8px;border:6px solid #fff;box-shadow:0 4px 14px #0001">'; }).join('') + (m.moment ? '<p style="font-family:var(--serif);font-size:19px;color:var(--ink2)">“' + esc(m.moment) + '”</p>' : '') + '<p class="muted small">' + esc(V.ownerName) + ' chose to share this with the group.</p></div>';
+  }
+  function freeCard(locked){
+    var m = V.match || {}, r = ranges || (V.me.free.length ? V.me.free.slice() : [{date:'', from:'', to:''}]); ranges = r;
+    var res = '';
+    if (m.options && m.options.length) res = '<p class="muted small" style="margin:12px 0 4px">' + (m.everyone ? 'Times that work for everyone who shared, and for ' + esc(V.ownerName) + ':' : 'No time works for everyone yet. Closest options:') + '</p>' + m.options.map(function(o){ return '<div class="li"><span><b>' + when(o.date, o.start) + '</b><small>' + o.n + ' of ' + m.people + ' free: ' + esc(o.names.join(', ')) + '</small></span></div>'; }).join('');
+    else if (m.reason === 'owner') res = '<p class="note" style="margin-top:10px">' + esc(V.ownerName) + ' has no open times in the next month right now, so there’s nothing to match yet.</p>';
+    else if (m.reason === 'none') res = '<p class="note" style="margin-top:10px">None of the shared times overlap with when ' + esc(V.ownerName) + ' is free. Try adding more days.</p>';
+    else res = '<p class="muted small" style="margin-top:10px">Once people share when they’re free, times that work for everyone show up here.</p>';
+    return '<div class="card"><h2>Find our <em>free time</em></h2><p class="muted small" style="margin-bottom:10px">Add the days and hours you’re free (' + esc(tzName(V.tz)) + '). Only the matching times are shown, never anyone’s calendar.</p>' +
+      (locked ? '' : '<div id="rg">' + r.map(function(x, i){ return '<div class="rng"><input type="date" data-r="' + i + '" data-f="date" value="' + esc(x.date) + '" aria-label="Day"><input type="time" data-r="' + i + '" data-f="from" value="' + esc(x.from) + '" aria-label="From"><span>to</span><input type="time" data-r="' + i + '" data-f="to" value="' + esc(x.to) + '" aria-label="To"><button class="btn ghost" data-rx="' + i + '" type="button" aria-label="Remove this time">✕</button></div>'; }).join('') + '</div>' +
+      '<div class="row"><button class="btn ghost" type="button" id="radd">+ Add another time</button><span style="flex:1"></span><button class="btn soft" type="button" id="rsave">Save my free times</button></div>') + res + '</div>';
+  }
+  // Place suggestions while typing (real OpenStreetMap listings, through the organizer's site).
+  function placeAC(inp){
+    if (!inp || inp.dataset.ac) return; inp.dataset.ac = '1'; inp.autocomplete = 'off';
+    var wrap = document.createElement('div'); wrap.style.position = 'relative'; wrap.style.flex = inp.style.flex || '1'; wrap.style.minWidth = '0'; inp.parentNode.insertBefore(wrap, inp); wrap.appendChild(inp); inp.style.width = '100%';
+    var list = document.createElement('div'); list.className = 'acl'; list.setAttribute('role', 'listbox'); list.hidden = true; wrap.appendChild(list);
+    inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', 'false');
+    var res = [], cur = -1, t = 0, seq = 0;
+    var close = function(){ list.hidden = true; inp.setAttribute('aria-expanded', 'false'); cur = -1; };
+    var draw = function(){ list.innerHTML = res.map(function(r, i){ return '<div role="option" data-i="' + i + '" class="' + (i === cur ? 'on' : '') + '"><b>' + esc(r.name) + '</b><small>' + esc([r.kind, r.address].filter(Boolean).join(' · ')) + '</small></div>'; }).join('') + '<p>' + (res.length ? 'From OpenStreetMap · or keep typing' : 'No matches. Keep typing.') + '</p>'; list.hidden = false; inp.setAttribute('aria-expanded', 'true'); };
+    var pick = function(i){ var r = res[i]; if (!r) return; inp.value = r.name + (r.address ? ', ' + r.address.split(',').slice(0, 2).join(',') : ''); close(); };
+    inp.addEventListener('input', function(){ clearTimeout(t); var q = inp.value.trim(); if (q.length < 3){ close(); return; }
+      t = setTimeout(function(){ var my = ++seq; fetch('/api/places?q=' + encodeURIComponent(q) + '&share=' + encodeURIComponent(token)).then(function(r){ return r.json(); }).then(function(j){ if (my !== seq) return; res = j.results || []; cur = -1; draw(); }).catch(close); }, 300); });
+    inp.addEventListener('keydown', function(e){ if (list.hidden || !res.length) return; if (e.key === 'ArrowDown'){ e.preventDefault(); cur = (cur + 1) % res.length; draw(); } else if (e.key === 'ArrowUp'){ e.preventDefault(); cur = (cur - 1 + res.length) % res.length; draw(); } else if (e.key === 'Enter' && cur >= 0){ e.preventDefault(); pick(cur); } else if (e.key === 'Escape') close(); });
+    list.addEventListener('mousedown', function(e){ var o = e.target.closest('[data-i]'); if (o){ e.preventDefault(); pick(+o.dataset.i); } });
+    inp.addEventListener('blur', function(){ setTimeout(close, 150); });
+  }
+  function bindFree(){
+    if (!$('rg')) return;
+    app.querySelectorAll('[data-r]').forEach(function(inp){ inp.onchange = function(){ ranges[+inp.dataset.r][inp.dataset.f] = inp.value; }; });
+    app.querySelectorAll('[data-rx]').forEach(function(b){ b.onclick = function(){ ranges.splice(+b.dataset.rx, 1); if (!ranges.length) ranges.push({date:'', from:'', to:''}); draw(); }; });
+    $('radd').onclick = function(){ var last = ranges[ranges.length - 1] || {}; ranges.push({date:'', from:last.from || '', to:last.to || ''}); draw(); };
+    $('rsave').onclick = function(){ var bad = ranges.filter(function(x){ return (x.date || x.from || x.to) && !(x.date && x.from && x.to && x.to > x.from); });
+      if (bad.length){ error = 'Each free time needs a day, a start and an end that’s after the start.'; draw(); return; }
+      act('free', {ranges:ranges.filter(function(x){ return x.date; })}, this); };
+  }
+  function optLabel(q, o){ return q.kind === 'date' ? when(o.date, o.start) || o.label : q.kind === 'time' ? t12(o.start) + (o.label ? ' · ' + o.label : '') : o.label; }
+  function pollCard(q, locked){
+    var top = Math.max(1, Math.max.apply(null, q.options.map(function(o){ return o.yes.length + o.maybe.length; }).concat([1])));
+    var dis = q.closed || locked;
+    return '<div class="card"><h2>' + esc(q.q) + '</h2>' + (q.closed ? '<p class="small muted" style="margin:-4px 0 6px">This poll is closed.</p>' : '<p class="small muted" style="margin:-4px 0 6px">Vote on as many as you like.</p>') +
+      q.options.map(function(o){ var mine = q.mine[o.id] || ''; return '<div class="opt"><div class="row" style="justify-content:space-between"><b>' + esc(optLabel(q, o)) + '</b><small>' + o.yes.length + ' available' + (o.maybe.length ? ', ' + o.maybe.length + ' maybe' : '') + '</small></div><div class="bar"><i style="width:' + Math.round(100 * (o.yes.length + o.maybe.length / 2) / top) + '%"></i></div>' +
+        (dis ? '' : '<div class="seg v" role="group" aria-label="Your vote for ' + esc(optLabel(q, o)) + '">' + [['yes','Available'],['maybe','Maybe'],['no','Unavailable']].map(function(v){ return '<button data-vote data-poll="' + q.id + '" data-opt="' + o.id + '" data-v="' + v[0] + '" aria-pressed="' + (mine === v[0]) + '">' + v[1] + '</button>'; }).join('') + '</div>') +
+        ((o.yes.length || o.maybe.length || o.no.length) ? '<small>' + esc([o.yes.length && 'Available: ' + o.yes.join(', '), o.maybe.length && 'Maybe: ' + o.maybe.join(', '), o.no.length && 'Unavailable: ' + o.no.join(', ')].filter(Boolean).join(' · ')) + '</small>' : '') + '</div>'; }).join('') +
+      (!dis && V.allowOptions ? '<form class="row" data-addopt="' + q.id + '" style="margin-top:8px">' + (q.kind === 'date' ? '<input type="date" name="d" aria-label="Date"><input type="time" name="s" aria-label="Time (optional)">' : q.kind === 'time' ? '<input type="time" name="s" aria-label="Time">' : '<input name="l" maxlength="80" placeholder="Add an option" aria-label="New option" style="flex:1">') + '<button class="btn soft">Add</button></form>' : '') + '</div>';
+  }
+})();
+</script>
+</body>
+</html>

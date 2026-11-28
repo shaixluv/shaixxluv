@@ -1,0 +1,9 @@
+{
+  "name": "shais-life-hq",
+  "private": true,
+  "type": "module",
+  "description": "Shai's Life HQ — personal dashboard with a Gemini assistant",
+  "dependencies": {
+    "@netlify/blobs": "^10.7.8"
+  }
+}
